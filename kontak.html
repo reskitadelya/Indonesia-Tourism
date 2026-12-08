@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontak | Indonesian Tourism</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌴</text></svg>">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Indonesian <span>Tourism</span></a>
+  <button id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+  <nav><ul id="menu"><li><a href="index.html">Beranda</a></li><li><a href="budaya.html">Budaya</a></li><li><a href="wisata.html">Wisata</a></li><li><a href="hotel.html">Hotel</a></li><li><a href="transaksi.html">Pemesanan</a></li><li><a href="kontak.html" class="aktif" aria-current="page">Kontak</a></li></ul></nav>
+</header>
+<main>
+<section class="hero"><h1>Kontak &amp; FAQ</h1><p>Pertanyaan umum dan formulir pesan.</p></section><section><h2>Pertanyaan Umum</h2><details class="faq"><summary>Kapan waktu terbaik berkunjung?</summary><p>Musim kemarau, umumnya April sampai Oktober, namun bisa berbeda antar daerah.</p></details><details class="faq"><summary>Apa yang perlu disiapkan wisatawan asing?</summary><p>Paspor yang masih berlaku serta visa dan syarat masuk sesuai informasi resmi imigrasi Indonesia.</p></details><details class="faq"><summary>Bagaimana cara membayar?</summary><p>Pilih metode di halaman Pemesanan. Tidak ada uang yang diproses.</p></details></section>
+<section><h2>Kirim Pesan</h2><form id="formKontak">
+<label>Nama<input required></label><label>Email<input type="email" required></label>
+<label>Pesan<textarea rows="4" required></textarea></label>
+<button class="tombol" type="submit">Kirim</button><p id="statusKontak" role="status"></p></form></section>
+</main>
+<button id="keAtas" aria-label="Kembali ke atas" hidden>&#8593;</button>
+<footer>
+  <p class="merek">Indonesian Tourism</p>
+  <p><a href="budaya.html">Budaya</a> · <a href="wisata.html">Wisata</a> · <a href="hotel.html">Hotel</a> · <a href="transaksi.html">Pemesanan</a> · <a href="kontak.html">Kontak</a></p>
+  <p>&copy; 2026 · Proyek tugas kuliah (bukan layanan pemesanan sungguhan)</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

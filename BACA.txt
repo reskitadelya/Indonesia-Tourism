@@ -1,0 +1,7 @@
+Taruh foto sendiri di folder ini (format .jpg) dengan nama:
+  the-mulia.jpg  -> The Mulia
+  phoenix.jpg  -> The Phoenix Hotel
+  padma.jpg  -> Padma Hotel
+  tugu.jpg  -> Hotel Tugu
+  kempinski.jpg  -> Hotel Indonesia Kempinski
+  majapahit.jpg  -> Hotel Majapahit

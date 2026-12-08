@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pemesanan | Indonesian Tourism</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌴</text></svg>">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Indonesian <span>Tourism</span></a>
+  <button id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+  <nav><ul id="menu"><li><a href="index.html">Beranda</a></li><li><a href="budaya.html">Budaya</a></li><li><a href="wisata.html">Wisata</a></li><li><a href="hotel.html">Hotel</a></li><li><a href="transaksi.html" class="aktif" aria-current="page">Pemesanan</a></li><li><a href="kontak.html">Kontak</a></li></ul></nav>
+</header>
+<main>
+<section class="hero"><h1>Pemesanan</h1><p>Pesan hotel, paket tur, dan antar-jemput bandara.</p></section>
+<p class="catatan">Ini simulasi: tidak ada pembayaran sungguhan. Data hanya disimpan di browser Anda.</p>
+<div class="dua">
+<form id="formPesan">
+  <label>Nama lengkap<input id="nama" required></label>
+  <label>Email<input id="email" type="email" required></label>
+  <label>Nomor telepon<input id="telepon" type="tel" required pattern="[0-9+ \-]{8,18}" title="8-18 karakter angka"></label>
+  <label>Hotel<select id="hotel"></select></label>
+  <label>Tanggal check-in<input id="masuk" type="date" required></label>
+  <label>Tanggal check-out<input id="keluar" type="date" required></label>
+  <label>Jumlah kamar<input id="kamar" type="number" min="1" max="10" value="1" required></label>
+  <label>Jumlah wisatawan<input id="orang" type="number" min="1" max="20" value="1" required></label>
+  <label>Paket tur (harga per orang)<select id="paket"></select></label>
+  <label class="cek"><input id="jemput" type="checkbox"> Antar-jemput bandara</label>
+  <label>Metode pembayaran<select id="bayar"><option>Transfer Bank</option><option>Kartu Kredit</option><option>Dompet Digital</option><option>Bayar di Tempat</option></select></label>
+  <p id="pesanError" role="alert"></p>
+  <button class="tombol" type="submit">Konfirmasi Pesanan</button>
+</form>
+<aside>
+  <h2>Rincian Biaya</h2><div id="rincian"></div>
+  <div id="bukti" hidden></div>
+</aside>
+</div>
+<section><h2>Riwayat Pesanan</h2><div id="riwayat"></div><button id="hapus" class="tombol">Hapus Riwayat</button></section>
+</main>
+<button id="keAtas" aria-label="Kembali ke atas" hidden>&#8593;</button>
+<footer>
+  <p class="merek">Indonesian Tourism</p>
+  <p><a href="budaya.html">Budaya</a> · <a href="wisata.html">Wisata</a> · <a href="hotel.html">Hotel</a> · <a href="transaksi.html">Pemesanan</a> · <a href="kontak.html">Kontak</a></p>
+  <p>&copy; 2026 · Proyek tugas kuliah (bukan layanan pemesanan sungguhan)</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

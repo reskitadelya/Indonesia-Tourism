@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wisata | Indonesian Tourism</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌴</text></svg>">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Indonesian <span>Tourism</span></a>
+  <button id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+  <nav><ul id="menu"><li><a href="index.html">Beranda</a></li><li><a href="budaya.html">Budaya</a></li><li><a href="wisata.html" class="aktif" aria-current="page">Wisata</a></li><li><a href="hotel.html">Hotel</a></li><li><a href="transaksi.html">Pemesanan</a></li><li><a href="kontak.html">Kontak</a></li></ul></nav>
+</header>
+<main>
+<section class="hero"><h1>Tempat Wisata Terbaik</h1><p>Pilih destinasi impian Anda.</p></section><input id="cari" type="search" placeholder="Cari nama tempat atau provinsi..." aria-label="Cari wisata"><div class="filter"><button data-filter="semua" class="aktif">Semua</button><button data-filter="alam">Alam</button><button data-filter="bahari">Bahari</button><button data-filter="sejarah">Sejarah</button></div><div class="grid"><article class="kartu" data-kategori="sejarah">
+  <div class="gambar g0" data-nama="Candi Borobudur" data-wiki="id:Borobudur">🏯</div>
+  <div class="isi"><small>Sejarah · Jawa Tengah</small><h3>Candi Borobudur</h3><p>Candi Buddha terbesar di dunia dan Situs Warisan Dunia UNESCO.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Melihat relief dan stupa, berkeliling desa sekitar.</p><p><b>Tips:</b> Datang pagi, pakai pakaian sopan, cek aturan naik ke struktur candi.</p></details><a class="tombol" href="transaksi.html?paket=1">Pesan Tur</a></div>
+</article><article class="kartu" data-kategori="sejarah">
+  <div class="gambar g1" data-nama="Candi Prambanan" data-wiki="id:Candi Prambanan">🛕</div>
+  <div class="isi"><small>Sejarah · DI Yogyakarta</small><h3>Candi Prambanan</h3><p>Kompleks candi Hindu abad ke-9 dengan relief Ramayana.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Melihat kompleks candi dan menonton Sendratari Ramayana sesuai jadwal.</p><p><b>Tips:</b> Sore hari lebih sejuk; bawa topi dan air minum.</p></details><a class="tombol" href="transaksi.html?paket=1">Pesan Tur</a></div>
+</article><article class="kartu" data-kategori="alam">
+  <div class="gambar g2" data-nama="Taman Nasional Komodo" data-wiki="id:Taman Nasional Komodo">🦎</div>
+  <div class="isi"><small>Alam · Nusa Tenggara Timur</small><h3>Taman Nasional Komodo</h3><p>Habitat asli komodo, Pulau Padar, dan Pantai Pink.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Melihat komodo, trekking Pulau Padar, snorkeling.</p><p><b>Tips:</b> Selalu ikuti pemandu (ranger) dan jaga jarak dari komodo.</p></details><a class="tombol" href="transaksi.html?paket=4">Pesan Tur</a></div>
+</article><article class="kartu" data-kategori="bahari">
+  <div class="gambar g3" data-nama="Raja Ampat" data-wiki="en:Raja Ampat Islands">🐠</div>
+  <div class="isi"><small>Bahari · Papua Barat Daya</small><h3>Raja Ampat</h3><p>Gugusan pulau karst dengan keanekaragaman laut kelas dunia.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Menyelam, snorkeling, menikmati pemandangan Piaynemo.</p><p><b>Tips:</b> Siapkan waktu beberapa hari dan jangan menyentuh karang.</p></details><a class="tombol" href="transaksi.html">Pesan Hotel</a></div>
+</article><article class="kartu" data-kategori="alam">
+  <div class="gambar g4" data-nama="Gunung Bromo" data-wiki="en:Mount Bromo">🌋</div>
+  <div class="isi"><small>Alam · Jawa Timur</small><h3>Gunung Bromo</h3><p>Panorama matahari terbit, lautan pasir, dan kawah aktif.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Melihat matahari terbit, lautan pasir, dan kawah.</p><p><b>Tips:</b> Bawa jaket dan masker; cek status aktivitas gunung.</p></details><a class="tombol" href="transaksi.html?paket=2">Pesan Tur</a></div>
+</article><article class="kartu" data-kategori="alam">
+  <div class="gambar g0" data-nama="Danau Toba" data-wiki="en:Lake Toba">🛶</div>
+  <div class="isi"><small>Alam · Sumatra Utara</small><h3>Danau Toba</h3><p>Danau vulkanik raksasa dengan Pulau Samosir dan budaya Batak.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Menyeberang ke Samosir dan mengenal budaya Batak.</p><p><b>Tips:</b> Cek jadwal kapal penyeberangan.</p></details><a class="tombol" href="transaksi.html">Pesan Hotel</a></div>
+</article><article class="kartu" data-kategori="bahari">
+  <div class="gambar g1" data-nama="Pulau Bali" data-wiki="en:Bali">🏖️</div>
+  <div class="isi"><small>Bahari · Bali</small><h3>Pulau Bali</h3><p>Pantai, sawah terasering, pura, dan seni budaya.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Wisata pantai, sawah Ubud, dan pura.</p><p><b>Tips:</b> Hormati upacara dan gunakan kain saat masuk pura.</p></details><a class="tombol" href="transaksi.html?paket=3">Pesan Tur</a></div>
+</article><article class="kartu" data-kategori="bahari">
+  <div class="gambar g2" data-nama="Bunaken" data-wiki="en:Bunaken">🤿</div>
+  <div class="isi"><small>Bahari · Sulawesi Utara</small><h3>Bunaken</h3><p>Taman laut dengan dinding karang yang terkenal untuk menyelam.</p><details><summary>Lihat detail</summary><p><b>Aktivitas:</b> Snorkeling dan menyelam di dinding karang.</p><p><b>Tips:</b> Gunakan operator selam resmi.</p></details><a class="tombol" href="transaksi.html">Pesan Hotel</a></div>
+</article></div><p id="kosong" hidden>Tempat tidak ditemukan.</p>
+</main>
+<button id="keAtas" aria-label="Kembali ke atas" hidden>&#8593;</button>
+<footer>
+  <p class="merek">Indonesian Tourism</p>
+  <p><a href="budaya.html">Budaya</a> · <a href="wisata.html">Wisata</a> · <a href="hotel.html">Hotel</a> · <a href="transaksi.html">Pemesanan</a> · <a href="kontak.html">Kontak</a></p>
+  <p>&copy; 2026 · Proyek tugas kuliah (bukan layanan pemesanan sungguhan)</p>
+</footer>
+<script src="js/script.js"></script>
+<script src="js/foto.js"></script>
+</body>
+</html>
